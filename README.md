@@ -7,6 +7,7 @@
 Covert is an HTTP debugger, HTTPS interception proxy and API client from [Undercover IT Firm](https://undercoveritfirm.com). Use it to inspect requests, troubleshoot responses, test APIs and change traffic with rules.
 
 [![Download latest release](https://img.shields.io/badge/Download-Latest%20release-00897B?style=for-the-badge)](https://github.com/savaskarofficial/covert/releases/latest)
+[![Download Android APK](https://img.shields.io/badge/Download-Android%20APK-00897B?style=for-the-badge)](https://github.com/savaskarofficial/covert/releases/latest/download/Covert-android-universal.apk)
 
 Covert is available for Android, Linux and Windows. Open the latest release for available downloads, system requirements and installation steps.
 
